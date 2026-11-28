@@ -29,7 +29,7 @@ Offline part (phone)
 4. Install the app (step 7 above), open it, tap **Backup → Load sample data** (or add a doctor).
 5. Turn on **Airplane mode** (also Wi-Fi off).
 6. Fully close the app (recents → swipe it away) and open it again from the home-screen icon. It must open, header shows **○ Offline · offline-ready**, and your data is there.
-7. While offline: add a doctor, a pharmacy, a product, a visit (tick the product), a feedback entry; edit and delete one record; export a CSV and the full JSON backup.
+7. While offline: add a doctor, a pharmacy, a product, a visit (tick the product), a feedback entry; edit and delete one record; export to Excel and take the full JSON backup.
 8. Open `.../selftest.html` while still in airplane mode → **Run all tests** → all PASS. The marker line shows the marker from step 3 (data survived closing).
 9. Close and reopen again: everything you added in step 7 is still there. Turn airplane mode off.
 
@@ -37,7 +37,7 @@ Desktop alternative: Chrome DevTools → Application → Service Workers → tic
 
 ## Data safety
 - Every change is written to the database immediately.
-- **Backup** tab: full JSON export, JSON import (asks before adding; asks again before overwriting), CSV export per table, CSV import (asks before overwriting), integrity check, erase (asks).
+- **Backup** tab: full JSON export, JSON restore (asks before adding; asks again before overwriting), Excel export (all tables or one table) and Excel import (asks before overwriting), integrity check, erase (asks).
 - The Home screen warns if the last backup is more than 7 days old or never made.
 - Keep backups outside the phone. Clearing Chrome's site data deletes the database.
 
